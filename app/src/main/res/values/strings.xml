@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">MTZ Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Dönüştür</string>
+    <string name="nav_library">Arşiv</string>
+    <string name="nav_guide">Rehber</string>
+
+    <!-- Studio / Hero -->
+    <string name="hero_badge">Rootsuz • Shizuku Yok</string>
+    <string name="hero_title">MTZ Tema Dönüştürücü</string>
+    <string name="hero_subtitle">MTZ arşivini incele, XML ve görselleri HyperOS / MIUI uyumlu hale getir, yerel Tema Yöneticisine doğrudan aktar.</string>
+    <string name="action_pick_mtz">MTZ Dosyası Seç</string>
+    <string name="action_reselect_mtz">Başka MTZ Seç</string>
+    <string name="action_convert_theme">Dönüştür ve Hazırla</string>
+    <string name="action_open_theme_manager">Tema Yöneticisinde Aç</string>
+    <string name="action_export_mtz">Cihaza Kaydet</string>
+    <string name="action_share_mtz">Paylaş</string>
+    <string name="action_inspect_xml">XML Önizle</string>
+    <string name="action_apply_wallpaper">Duvar Kağıdı Yap</string>
+    <string name="action_apply_lockscreen_wp">Kilit Ekranı</string>
+    <string name="action_apply_home_wp">Ana Ekran</string>
+    <string name="action_apply_both_wp">Her İkisi</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_back">Geri</string>
+    <string name="action_open_manager_direct">Yerel Temalar Uygulamasını Aç</string>
+    <string name="action_sample_generate">Örnek MTZ ile Test Et</string>
+
+    <!-- Device Status -->
+    <string name="device_status_title">Cihaz Uyumluluk Özeti</string>
+    <string name="device_manager_found">Tema Yöneticisi Hazır</string>
+    <string name="device_manager_missing">Standart Paylaşım Modu</string>
+    <string name="device_permission_none">Depolama izni gerekmiyor (SAF)</string>
+
+    <!-- Converter Profile & Options -->
+    <string name="section_profile">Hedef Sistem Profili</string>
+    <string name="section_metadata">Tema Kimlik Bilgileri</string>
+    <string name="section_components">Tema Bileşenleri</string>
+    <string name="section_visual_fixes">XML ve Görsel Düzenlemeleri</string>
+    <string name="section_log">Dönüştürme Raporu</string>
+    <string name="section_wallpapers">Çıkarılan Duvar Kağıtları</string>
+    <string name="section_previews">Önizleme Görselleri</string>
+
+    <string name="label_theme_title">Tema Adı</string>
+    <string name="label_theme_author">Geliştirici / Yazar</string>
+    <string name="label_theme_designer">Tasarımcı</string>
+    <string name="label_theme_version">Sürüm</string>
+
+    <string name="toggle_rewrite_xml">description.xml yapısını HyperOS/MIUI standardına göre yeniden yaz</string>
+    <string name="toggle_clean_component_xml">Bileşen içi eski XML etiketlerini ve BOM karakterlerini temizle</string>
+    <string name="toggle_normalize_previews">Önizleme görsellerini optimize et (JPEG / 1080p sınırı)</string>
+    <string name="toggle_normalize_wallpapers">Duvar kağıtlarını cihaz ekranına uygun boyutlandır</string>
+    <string name="toggle_strip_junk">Gereksiz gizli sistem dosyalarını temizle (.DS_Store, __MACOSX)</string>
+    <string name="toggle_ensure_theme_values">Eksik theme_values.xml dosyalarını otomatik onar</string>
+
+    <!-- Component Labels -->
+    <string name="comp_icons">İkon Paketi</string>
+    <string name="comp_lockscreen">Kilit Ekranı</string>
+    <string name="comp_wallpaper">Duvar Kağıdı</string>
+    <string name="comp_systemui">Kontrol Merkezi / Sistem UI</string>
+    <string name="comp_launcher">Ana Ekran (MIUI Home)</string>
+    <string name="comp_settings">Ayarlar Görünümü</string>
+    <string name="comp_contacts">Rehber / Arama</string>
+    <string name="comp_mms">Mesajlar</string>
+    <string name="comp_framework">Sistem Çerçevesi</string>
+    <string name="comp_fonts">Yazı Tipleri</string>
+    <string name="comp_bootanimation">Açılış Animasyonu</string>
+
+    <!-- Library -->
+    <string name="library_title">Tema Arşivi</string>
+    <string name="library_subtitle">Dönüştürdüğün ve incelediğin tüm MTZ paketleri cihazında güvenle saklanır.</string>
+    <string name="library_empty_title">Henüz Kayıtlı Tema Yok</string>
+    <string name="library_empty_body">Dönüştür sekmesinden bir .mtz dosyası seçerek başlayabilir ya da örnek paketle dönüştürücüyü deneyebilirsin.</string>
+
+    <!-- Guide -->
+    <string name="guide_title">Rootsuz Aktarım Rehberi</string>
+    <string name="guide_subtitle">Shizuku, ADB veya root olmadan Xiaomi / Redmi cihazlarda en yüksek uyumluluk için adımlar.</string>
+
+    <!-- Status Messages -->
+    <string name="status_reading_archive">MTZ arşivi okunuyor…</string>
+    <string name="status_converting">XML ve görseller düzenleniyor…</string>
+    <string name="status_convert_success">Tema başarıyla dönüştürüldü ve aktarıma hazır!</string>
+    <string name="status_export_success">MTZ dosyası seçilen konuma kaydedildi.</string>
+    <string name="status_wallpaper_applied">Duvar kağıdı başarıyla uygulandı!</string>
+    <string name="status_error_invalid_mtz">Seçilen dosya geçerli bir MTZ / ZIP arşivi değil.</string>
+    <string name="status_error_generic">İşlem sırasında bir hata oluştu: %1$s</string>
+    <string name="status_manager_fallback">Yerel Tema Yöneticisi doğrudan açılamadı; paylaşım menüsü açıldı.</string>
+    <string name="cd_hero_art">MTZ Studio soyut katman görseli</string>
+    <string name="cd_empty_vault">Boş tema arşivi görseli</string>
+    <string name="cd_theme_preview">Tema önizleme görseli</string>
+    <string name="cd_back_button">Geri dön</string>
+    <string name="cd_delete_theme">Temayı sil</string>
+    <string name="cd_open_theme">Temayı aç</string>
+</resources>

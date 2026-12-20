@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mtz_obsidian">#FF0E1117</color>
+    <color name="mtz_orange">#FFFF6B2B</color>
+    <color name="mtz_teal">#FF2ED8C3</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

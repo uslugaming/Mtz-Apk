@@ -1,0 +1,6 @@
+{
+  "name": "MTZ Studio",
+  "description": "Rootsuz ve Shizuku gerektirmeyen Xiaomi/Redmi MTZ tema dönüştürücü ve yerel tema yöneticisi aktarım aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
